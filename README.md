@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**TONI3101/TONI3101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Toni.H.A
 
-Here are some ideas to get you started:
+Passionate about technology, systems and infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Committed to continuous learning, practical experimentation
+and solving real-world technical challenges.
+
+## Technical Interests
+
+- Systems Administration
+- Linux & Windows Server
+- Networking & Infrastructure
+- Virtualization
+- Cybersecurity
+- Automation & Scripting
+
+## Technologies & Tools
+
+- Linux
+- Windows Server
+- PowerShell & Bash
+- Python
+- Ansible
+- Git & GitHub
+
+## Projects
+
+A collection of practical projects, technical documentation
+and experiments focused on IT infrastructure and automation.
